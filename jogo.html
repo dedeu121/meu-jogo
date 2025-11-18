@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Jogo: Adivinhe a Palavra</title>
+<style>
+    body {
+        background: #111;
+        color: white;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+    }
+    h1 { font-size: 22px; }
+    input, button {
+        padding: 6px 10px;
+        margin: 4px;
+        border-radius: 6px;
+        border: none;
+    }
+    button {
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+<h1>Jogo: Adivinhe a palavra</h1>
+<p>Digite palavras e tente adivinhar!</p>
+
+<input id="entrada" type="text" placeholder="Digite aqui..." />
+<button onclick="enviar()">Enviar</button>
+<button onclick="limpar()">Limpar</button>
+
+<p id="resultado"></p>
+
+<script>
+function enviar() {
+    const entrada = document.getElementById('entrada').value;
+    document.getElementById('resultado').textContent = "Você digitou: " + entrada;
+}
+function limpar() {
+    document.getElementById('entrada').value = "";
+    document.getElementById('resultado').textContent = "";
+}
+</script>
+
+</body>
+</html>
